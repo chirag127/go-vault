@@ -2,6 +2,11 @@
 
 All notable changes documented here. Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased] - 2026-11-30
+
+### Chore
+- Bump six dependencies in the all-deps group.
+
 ## [Unreleased] - 2026-11-24
 
 ### Chore
